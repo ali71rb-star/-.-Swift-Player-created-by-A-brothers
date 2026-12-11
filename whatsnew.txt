@@ -1,1 +1,16 @@
-no changes
+Swift Player  Version 1.0 Updates
+ 1. Fix Move  Copy Function
+ The Move and Copy functions have been fixed.
+ 2. Remove Empty Folders After Move
+ After a successful Move the selected folder and its empty subfolders are automatically deleted.
+ If any file is left an error occurs or the operation is cancelled the folders are not deleted.
+ During Copy the original folder is never deleted.
+ This works with Internal Storage SD Card and USB storage.
+ 3. Progress Window
+During folder Move or Copy the progress window shows
+ A title for example Moving folder Songs with 12 files inside 340 MB.
+ For multiple folders Moving 3 folders with 40 files inside.
+ The name of the file currently being processed.
+ A progress bar.
+ Progress details for example 37  120 MB of 340 MB.
+ A Cancel button.
